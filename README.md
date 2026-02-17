@@ -1,16 +1,3 @@
-# myapp
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# IAMoviles Act 9 una pantalla diseño
+<img width="293" height="483" alt="image" src="https://github.com/user-attachments/assets/a27b5885-5d7b-44e7-84e1-5522ed325a78" />
+<img width="585" height="714" alt="image" src="https://github.com/user-attachments/assets/3af2ca4e-ac61-4953-990a-f394aea6b45b" />
